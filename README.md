@@ -119,4 +119,4 @@ The part I enjoyed most was the ragdoll, because it's something I had never done
 
 If I was to redo the project or continue on with it I would add a properly made get up animation rather than have him just jolt up to standing again. I could also add more options to UI to make it show speed or what state is active at that moment.
 
-AI Assistance: I used claude to help smooth out my early animations as I felt they were originally very stiff. I also used it to help me understand the various systems better(blend trees).
+AI Assistance: I used claude to help smooth out my early animations as I felt they were originally very stiff. I also used it for the basic scripts and to help me understand the various systems better(blend trees).
